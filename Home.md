@@ -24,10 +24,10 @@ The Install.wim must be a single-indexed image. To create a single-indexed image
 
 For more details, see this Microsoft guide: https://docs.microsoft.com/en-us/windows-hardware/manufacture/desktop/system-builder-deployment-of-windows-10-for-desktop-editions
 
-Requires deployment resources to be saved to a network share named as USB-B with sub-folder named Deployment
+Deployment resources from the USB-B download should be saved to a network share with sub-folder named Deployment
 Download the USB-B content from this Microsoft website and expand to your Deployment Share: http://aka.ms/usb-b
 
-Z:\Share\Deployment contains the following files from the http://aka.ms/usb-b download;
+`Z:\Share\Deployment` contains the following files from the http://aka.ms/usb-b download;
 * `ApplyImage.bat` - batch file used to apply image files to hard disk
 * `CreatePartitions-BIOS.txt` - Text file used by ApplyImage.bat and Diskpart to setup BIOS disk partitions
 * `CreatePartitions-UEFI.txt` - Text file used by ApplyImage.bat and Diskpart to setup UEFI disk partitions
