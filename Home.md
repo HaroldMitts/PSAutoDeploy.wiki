@@ -28,12 +28,12 @@ Requires deployment resources to be saved to a network share named as USB-B with
 Download the USB-B content from this Microsoft website and expand to your Deployment Share: http://aka.ms/usb-b
 
 Z:\Share\Deployment contains the following files from the http://aka.ms/usb-b download;
-* ApplyImage.bat - batch file used to apply image files to hard disk
-* CreatePartitions-BIOS.txt - Text file used by ApplyImage.bat and Diskpart to setup BIOS disk partitions
-* CreatePartitions-UEFI.txt - Text file used by ApplyImage.bat and Diskpart to setup UEFI disk partitions
-* HideRecoveryPartitions-BIOS.txt - Text file used by ApplyImage.bat and Diskpart to hide BIOS recovery partitions
-* HideRecoveryPartitions-UEFI.txt - Text file used by ApplyImage.bat and Diskpart to hide UEFI recovery partitions
-* Walkthrough-Deploy.bat - batch file used to detect PC firmware type (UEFI or BIOS) and accept image file name to use for image deployment
+* `ApplyImage.bat` - batch file used to apply image files to hard disk
+* `CreatePartitions-BIOS.txt` - Text file used by ApplyImage.bat and Diskpart to setup BIOS disk partitions
+* `CreatePartitions-UEFI.txt` - Text file used by ApplyImage.bat and Diskpart to setup UEFI disk partitions
+* `HideRecoveryPartitions-BIOS.txt` - Text file used by ApplyImage.bat and Diskpart to hide BIOS recovery partitions
+* `HideRecoveryPartitions-UEFI.txt` - Text file used by ApplyImage.bat and Diskpart to hide UEFI recovery partitions
+* `Walkthrough-Deploy.bat` - batch file used to detect PC firmware type (UEFI or BIOS) and accept image file name to use for image deployment
 
 ### Device Driver Repository
 Copy INF device drivers to the distribution share into sub-folders named after the BIOS values as determined by WMIC. The folder should contain a folder for each device driver, separated into sub-folders based on the device name.
