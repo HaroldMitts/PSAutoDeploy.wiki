@@ -1,1 +1,1 @@
-Video of PSAutoDeploy in use https://youtu.be/G4wg0EAleCg
+Watch a brief video of PSAutoDeploy in use https://youtu.be/G4wg0EAleCg
