@@ -1,7 +1,7 @@
 # Determine WMI values for a device
 In order to setup driver files in the correct folder names, so that PSAutoDeploy.ps1 or other scripts like the driver injection script can find them, you need to run a few commands to see what the device manufacturer has entered into the BIOS or UEFI tables, for each device. This can be done rather easily using WMIC, from within a running Windows installation by running the following commands;
 
-## This page has a command script which will determine the values using WMIC. 
+### This page has a command script which will determine the values using WMIC. 
 https://github.com/HaroldMitts/Offline-DI/blob/master/BIOS-Values.cmd
 
 ## The following are PowerShell commands you can use to determine the values for manuufacturer, model, and OS architecture;
