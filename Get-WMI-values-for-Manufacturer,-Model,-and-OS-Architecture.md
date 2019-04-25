@@ -6,7 +6,7 @@ https://github.com/HaroldMitts/Offline-DI/blob/master/BIOS-Values.cmd
 
 ## The following are PowerShell commands you can use to determine the values for manuufacturer, model, and OS architecture;
 
-`$SysManufacturer = (Get-WmiObject -Class:Win32_ComputerSystem).Manufacturer'
+`$SysManufacturer = (Get-WmiObject -Class:Win32_ComputerSystem).Manufacturer`
 
 `$SysModel = (Get-WmiObject -Class:Win32_ComputerSystem).Model`
 
