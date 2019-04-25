@@ -4,7 +4,7 @@ In order to setup driver files in the correct folder names, so that PSAutoDeploy
 This page has a command script which will determine the values using WMIC. 
 https://github.com/HaroldMitts/Offline-DI/blob/master/BIOS-Values.cmd
 
-The following are PowerShell commands you can use to determine the values for manuufacturer, model, and OS architecture;
+The following are PowerShell commands you can use to determine the values for manufacturer, model, and OS architecture;
 
 `$SysManufacturer = (Get-WmiObject -Class:Win32_ComputerSystem).Manufacturer; Write-Host "PC Manufacturer: " -NoNewline; Write-Host "$SysManufacturer"`
 
