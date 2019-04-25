@@ -6,16 +6,11 @@ https://github.com/HaroldMitts/Offline-DI/blob/master/BIOS-Values.cmd
 
 ## The following are PowerShell commands you can use to determine the values for manuufacturer, model, and OS architecture;
 
-`$SysManufacturer = (Get-WmiObject -Class:Win32_ComputerSystem).Manufacturer`
+`$SysManufacturer = (Get-WmiObject -Class:Win32_ComputerSystem).Manufacturer; Write-Host "PC Manufacturer: " -NoNewline; Write-Host "$SysManufacturer"`
 
-`$SysModel = (Get-WmiObject -Class:Win32_ComputerSystem).Model`
+`$SysModel = (Get-WmiObject -Class:Win32_ComputerSystem).Model; Write-Host "PC Model: " -NoNewline; Write-Host "$SysModel"`
 
-`$OSArch = (Get-WmiObject Win32_OperatingSystem).OSArchitecture`
+`$OSArch = (Get-WmiObject Win32_OperatingSystem).OSArchitecture; Write-Host "OS Architecture: " -NoNewline; Write-Host "$OSArch"`
 
-`Write-Host "PC Manufacturer: " -NoNewline; Write-Host "$SysManufacturer"`
-
-`Write-Host "PC Model: " -NoNewline; Write-Host "$SysModel"`
-
-`Write-Host "OS Architecture: " -NoNewline; Write-Host "$OSArch"`
 
 Alternatively, you can also run these same commands from within WinPE, but the WinPE will need to have the optional components added so that it supports running WMI queries.
