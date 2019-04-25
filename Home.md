@@ -36,7 +36,7 @@ Download the USB-B content from this Microsoft website and expand to your Deploy
 * `Walkthrough-Deploy.bat` - batch file used to detect PC firmware type (UEFI or BIOS) and accept image file name to use for image deployment
 
 ### Device Driver Repository
-Copy INF device drivers to the distribution share into sub-folders named after the BIOS values as determined by WMIC. The folder should contain a folder for each device driver, separated into sub-folders based on the device name.
+Copy INF device drivers to the distribution share into sub-folders named after the BIOS values as determined by WMIC. The folder should contain a folder for each device driver, separated into sub-folders based on the device name. To determine the required folder names where you will save the drivers, see this page for details and examples; https://github.com/HaroldMitts/PSAutoDeploy/wiki/Get-WMI-values-for-Manufacturer,-Model,-and-OS-Architecture
 
 32-bit Driver Example;
 
@@ -52,5 +52,3 @@ etc... for each device in the PC needing drivers you wish to include
 * Z:\Share\Drivers\Lenovo\G40\64-bit\igdlh64
 
 etc... for each device in the PC needing drivers you wish to include
-
-The WinPE used to run PSAutoDeploy.ps1 will require several optional components as described at this page https://github.com/HaroldMitts/Build-CustomPE
