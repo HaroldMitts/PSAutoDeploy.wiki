@@ -13,4 +13,4 @@ https://github.com/HaroldMitts/Offline-DI/blob/master/BIOS-Values.cmd
 `$OSArch = (Get-WmiObject Win32_OperatingSystem).OSArchitecture; Write-Host "OS Architecture: " -NoNewline; Write-Host "$OSArch"`
 
 
-Alternatively, you can also run these same commands from within WinPE, but the WinPE will need to have the optional components added so that it supports running WMI queries.
+Alternatively, you can also run these same commands from within WinPE, but the WinPE will need to have the optional components added so that it supports running WMI queries. More details and example script can be found here: https://github.com/HaroldMitts/Build-CustomPE
