@@ -9,3 +9,5 @@ Watch a brief video of PSAutoDeploy in use https://youtu.be/G4wg0EAleCg
 [Windows Insider Preview download](https://www.microsoft.com/en-us/software-download/windowsinsiderpreviewadvanced)
 
 [Windows 10 Update History](https://support.microsoft.com/en-us/help/4464619)
+
+[Get WMI Device Values](https://github.com/HaroldMitts/PSAutoDeploy/wiki/Get-WMI-values-for-Manufacturer,-Model,-and-OS-Architecture)
