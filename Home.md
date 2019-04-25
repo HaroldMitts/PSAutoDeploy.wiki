@@ -53,3 +53,4 @@ etc... for each device in the PC needing drivers you wish to include
 
 etc... for each device in the PC needing drivers you wish to include
 
+The WinPE used to run PSAutoDeploy.ps1 will require several optional components as described at this page https://github.com/HaroldMitts/Build-CustomPE
