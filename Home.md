@@ -1,5 +1,5 @@
 # PSAutoDeploy.ps1
-PSAutoDeploy is a sample script used to build a simple deployment solution for Windows 10. The real benefit of this script is the driver injection so that you can use a single image and just build up a driver repository, instead of having different images just due to device driver differences. 
+PSAutoDeploy is a sample script used to build a simple deployment solution for Windows 10. The real benefit of this script is the driver injection process, which occurs after Windows deployment, so that you can use a single generic image and leverage a driver repository, instead of having different images just due to device driver differences. With Windows 10 releasing twice per year, managing many model-specific images may not be the most efficient method of deployment. 
 
 ## Requirements
 Requires the following WinPE optional components;
