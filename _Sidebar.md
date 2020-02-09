@@ -1,4 +1,4 @@
-Watch a brief video of PSAutoDeploy in use https://youtu.be/G4wg0EAleCg
+Watch a brief video of PSAutoDeploy in use https://youtu.be/PMnPsvOI_jU
 
 [Microsoft Manufacturing Guidance](https://docs.microsoft.com/en-us/windows-hardware/manufacture/desktop/index)
 
