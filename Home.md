@@ -42,7 +42,7 @@ Copy INF device drivers to the distribution share into sub-folders named after t
 
 * Z:\Share\Drivers\Lenovo\G40\32-bit\
 * Z:\Share\Drivers\Lenovo\G40\32-bit\intelaud
-* Z:\Share\Drivers\Lenovo\G40\32-bit\igdlh64
+* Z:\Share\Drivers\Lenovo\G40\32-bit\igdlh32
 
 etc... for each device in the PC needing drivers you wish to include
 
